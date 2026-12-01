@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """The study split and the 13 excluded hold-out patients (Section 2.1; Supplementary Table S10).
 The original pipeline (original_notebooks/Step0) partitioned the 291 patients with annotated cores and follow-up into a
-training block (194 patients) and a hold-out block (97 patients). Before survival modeling, 13 hold-out patients were
-excluded because their H&E images were judged unusable on pathological review (clinical/clinical_excluded_holdout13.csv);
+training block (194 patients) and a hold-out block (97 patients). After the split, at the stage of model evaluation, 13 hold-out patients were
+excluded because their H&E images were judged unusable (clinical/clinical_excluded_holdout13.csv);
 the other 84 form the test cohort (pipeline_outputs/sur.csv).
   1) Baseline balance of the original partition, 194 vs 97 patients (tests as in Table 1)
                                                       -> analysis_outputs/Table_split_balance_194_vs_97.csv
